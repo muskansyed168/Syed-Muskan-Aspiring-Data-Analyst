@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Beginner-friendly portfolio of Syed Muskan, an aspiring data analyst.">
+<title>Syed Muskan | Aspiring Data Analyst</title>
+<style>
+:root{--ink:#172033;--muted:#667085;--line:#e6e9ef;--soft:#f7f8fa;--accent:#286b61;--accent-soft:#eaf4f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 Inter,Segoe UI,Arial,sans-serif}
+.wrap{width:min(960px,90%);margin:auto}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:4}
+.nav{height:66px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px;color:var(--ink)}.brand span{color:var(--accent)}
+.links{display:flex;gap:22px;font-size:.9rem;color:var(--muted)}.links a{color:inherit}
+.hero{padding:82px 0 68px;display:grid;grid-template-columns:1fr 190px;gap:45px;align-items:center}
+.kicker{font-size:.78rem;letter-spacing:1.7px;text-transform:uppercase;font-weight:750;color:var(--accent)}
+h1{font-size:clamp(2.5rem,6vw,4.2rem);letter-spacing:-2px;line-height:1.12;margin:12px 0}
+h1 span{color:var(--accent)}.intro{font-size:1.1rem;color:var(--muted);max-width:630px}
+.photo{width:180px;height:180px;border:1px dashed #b9c7c3;border-radius:50%;background:var(--soft);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.85rem;padding:22px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:10px 17px;border:1px solid var(--accent);border-radius:7px;font-weight:650}.btn.primary{background:var(--accent);color:white}
+section{padding:48px 0;border-top:1px solid var(--line)}h2{font-size:1.65rem;letter-spacing:-.5px;margin:0 0 7px}.sub{margin:0 0 24px;color:var(--muted)}
+.panel{border:1px solid var(--line);border-radius:12px;padding:22px;background:white}.panel p{margin:0;color:#465166}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{border:1px solid var(--line);border-radius:10px;padding:17px;background:#fff}.skill h3{font-size:1rem;margin:0 0 4px}.skill p{margin:0;color:var(--muted);font-size:.92rem}
+.level{display:inline-block;margin-top:10px;background:var(--accent-soft);color:#245b52;border-radius:20px;padding:3px 9px;font-size:.75rem;font-weight:700}
+.item{padding:17px 0;border-bottom:1px solid var(--line)}.item:last-child{border-bottom:0}.item h3{margin:0 0 3px;font-size:1rem}.item p{margin:0;color:var(--muted)}
+.note{background:var(--soft);border-left:3px solid var(--accent);padding:16px 18px;border-radius:4px;color:#4c5668}
+.contact{background:var(--soft);border:1px solid var(--line);padding:22px;border-radius:12px}.contact p{margin:6px 0}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem;text-align:center}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding:55px 0}.photo{grid-row:1;width:130px;height:130px}.links{gap:12px;overflow:auto}.links a{white-space:nowrap;font-size:.8rem}.grid{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav"><a class="brand" href="#home">SYED MUSKAN<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#learning">Learning</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<main class="wrap">
+<header class="hero" id="home">
+<div><div class="kicker">Data Analyst Fresher · Learning & Growing</div>
+<h1>Hello, I'm <span>Syed Muskan.</span></h1>
+<p class="intro">A final-year B.Tech Electronics and Communication Engineering student building foundational skills in data analytics. I am currently learning Excel, SQL, Python and Power BI, and looking forward to applying these skills through practical projects.</p>
+<div class="actions"><a class="btn primary" href="#skills">Explore my skills</a><a class="btn" href="#contact">Contact me</a></div></div>
+<div class="photo">Add your<br>professional<br>profile photo</div>
+</header>
+
+<section id="about"><h2>About me</h2><p class="sub">A beginner in data analytics with an engineering background.</p>
+<div class="panel"><p>I am a final-year B.Tech student in Electronics and Communication Engineering at Sai Rajeswari Institute of Technology (SRIT). I am exploring data analytics because I enjoy learning how information can be organised, understood and used to support decisions. I am at the beginning of my analytics journey and currently developing my skills in Excel, SQL, Python and Power BI. I value continuous learning, patience and problem solving, and I am seeking an opportunity to gain practical experience and grow in this field.</p></div></section>
+
+<section id="skills"><h2>Skills I'm learning</h2><p class="sub">Current self-assessed level. These are learning-stage skills, not professional experience.</p>
+<div class="grid">
+<div class="skill"><h3>Microsoft Excel</h3><p>Beginner — learning spreadsheet basics, data entry, formatting and simple operations.</p><span class="level">Beginner</span></div>
+<div class="skill"><h3>SQL</h3><p>Beginner — learning basic database queries and how to retrieve information.</p><span class="level">Beginner</span></div>
+<div class="skill"><h3>Python</h3><p>Basic — familiar with introductory programming concepts and continuing to practise.</p><span class="level">Basic</span></div>
+<div class="skill"><h3>Power BI</h3><p>Beginner — starting to learn the tool and its role in data visualisation.</p><span class="level">Beginner</span></div>
+</div></section>
+
+<section id="learning"><h2>My learning journey</h2><p class="sub">The areas I am currently working to improve.</p>
+<div class="panel">
+<div class="item"><h3>Excel fundamentals</h3><p>Building confidence with spreadsheets and basic data handling.</p></div>
+<div class="item"><h3>SQL fundamentals</h3><p>Practising introductory queries and understanding structured data.</p></div>
+<div class="item"><h3>Python practice</h3><p>Strengthening programming basics step by step.</p></div>
+<div class="item"><h3>Power BI introduction</h3><p>Getting familiar with data visualisation and dashboard concepts.</p></div>
+</div>
+<p class="note" style="margin-top:16px">I am currently learning and have not yet completed data analytics portfolio projects. I plan to add practical work here as I gain experience.</p>
+</section>
+
+<section id="education"><h2>Education & certifications</h2><p class="sub">My academic background and completed courses.</p>
+<div class="panel">
+<div class="item"><h3>B.Tech — Electronics and Communication Engineering</h3><p>Sai Rajeswari Institute of Technology (SRIT) · Final year</p></div>
+<div class="item"><h3>MATLAB Advanced</h3><p>Infosys Springboard · Course completed and certificate received.</p></div>
+<div class="item"><h3>NPTEL course — IIT Hyderabad</h3><p>Successfully completed · Score: 74%.</p></div>
+</div></section>
+
+<section id="contact"><h2>Contact</h2><p class="sub">I welcome opportunities to learn, connect and gain entry-level experience.</p>
+<div class="contact"><p><strong>Email:</strong> Add your professional email address</p><p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/syed-muskan-971574327" target="_blank" rel="noopener">View my LinkedIn profile</a></p><p><strong>Location:</strong> India</p></div>
+</section>
+</main>
+<footer>© 2026 Syed Muskan · Aspiring Data Analyst</footer>
+</body></html>
